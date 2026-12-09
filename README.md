@@ -1,32 +1,107 @@
-# Southern Minnesota bioethanol supply chain optimization
+# Regional Bioethanol Supply Chain Optimization
 
-Starter workspace for the ChEn/MatS 5801 course project. The goal is to implement a regional adaptation of Wang et al. (2024), validate it, compare its behavior with the published case study, and only then study centralized versus decentralized refinery networks.
+![Julia](https://img.shields.io/badge/Language-Julia-9558B2)
+![JuMP](https://img.shields.io/badge/Modeling-JuMP-blue)
+![CPLEX](https://img.shields.io/badge/Solver-IBM%20CPLEX-054ADA)
+![MILP](https://img.shields.io/badge/Optimization-MILP-green)
+![Status](https://img.shields.io/badge/Status-In%20Development-orange)
 
-## Getting started (Julia in Jupyter)
+## Project Overview
 
-1. Extract this ZIP and open the `Bioethanol_Optimization` folder in Jupyter.
-2. Open `01_Data_Preparation.ipynb` and select your installed Julia kernel (the metadata suggests Julia 1.12; select your actual Julia kernel if different).
-3. Ensure the working directory shown by `pwd()` is this project folder. Run the first setup cell once; it activates a local Julia project and installs the needed packages. This creates `Project.toml` and `Manifest.toml` locally.
-4. Run the imports and raw-data checks. Each subsequent notebook activates the same local project.
-5. CPLEX requires a working local CPLEX installation/license. Installing the Julia wrapper alone is not sufficient. Run the solver smoke test in Notebook 02. If the test fails, diagnose the existing installation before proceeding.
-6. Work through the numbered notebooks in order. Restart the kernel and rerun from top to bottom to verify reproducibility when the project is finished.
+This project develops a mathematical optimization framework for regional bioethanol supply chain network design, integrating geographical information, agricultural resource availability, market demand, and techno-economic considerations.
 
-If the Julia kernel is missing, open a Julia REPL, run `using Pkg; Pkg.add("IJulia")`, then `using IJulia; IJulia.notebook()` from this project folder.
+The framework investigates optimal facility locations, capacity selection, resource allocation, and transportation decisions through mixed-integer linear programming (MILP).
 
-## Notebook sequence
+The study adapts an existing research methodology to a regional case study in Southern Minnesota and extends the analysis to evaluate alternative supply chain configurations under uncertainty.
 
-- 01: data inspection, biomass and demand estimation, geographical distance calculation, candidate screening.
-- 02: mathematical formulation, CPLEX check, reusable MILP and baseline.
-- 03: independent checks, feasible/infeasible test instances, LP relaxation.
-- 04: adapted scenario reliability, residue retention sensitivity, paper comparison.
-- 05: centralized versus decentralized extension, with optional transportation and radius sensitivity.
+## Research Objectives
 
-## Data status and provenance
+- Develop a geographically informed supply chain optimization framework.
+- Determine optimal refinery locations and capacity configurations.
+- Minimize annual supply chain costs under operational and geographical constraints.
+- Evaluate the impact of uncertainty on network design and operational decisions.
+- Compare centralized and decentralized supply chain configurations.
+- Investigate the sensitivity of optimization decisions to key model parameters.
 
-`data/raw/` contains seven unchanged CSV extracts from the earlier raw-input ZIP and its original source register (`README.txt`). These are not original untouched agency downloads. No processed results are supplied. Keep the raw inputs unchanged and save calculated data in `data/processed/`.
+## Methodological Framework
 
-The historical 2021 corn records still require source verification; the three annual corn observations are insufficient for robust extreme-quantile estimation. County ethanol demand is not directly measured, geographic bounds are not precise site locations, and the full GIS exclusion layers and VMT workbook are not supplied. The reference paper uses straight-line distances; road distances are not required for the baseline. County-level screening is an adaptation rather than parcel-level GIS validation. Distinguish published coefficients, estimates and assumptions. See the raw source register for URLs and details.
+```mermaid
+flowchart TD
+    A[Regional Data Collection] --> B[Data Validation and Integration]
+    B --> C[Biomass Supply and Demand Estimation]
+    C --> D[Geographical Transportation Network]
+    D --> E[Candidate Location Assessment]
+    E --> F[MILP Formulation]
+    F --> G[Baseline Optimization]
+    G --> H[Scenario and Sensitivity Analysis]
+    H --> I[Centralized vs Decentralized Networks]
+    I --> J[Comparative Assessment]
+```
 
-## Reference
-Wang et al. (2024), Journal of Environmental Management, 351, 119883. https://doi.org/10.1016/j.jenvman.2023.119883
-Use the main paper and supplementary Table S1 already supplied separately. The notebooks are scaffolds, not a solved case study.
+## Mathematical Optimization
+
+The proposed model jointly considers four major cost components:
+
+| Component | Description |
+|---|---|
+| Capital investment | Annualized facility establishment costs |
+| Operating costs | Fixed and variable operational expenditures |
+| Procurement costs | Feedstock acquisition costs |
+| Transportation costs | Inbound and outbound logistics costs |
+
+The optimization framework incorporates resource availability, facility capacity, demand satisfaction, transportation eligibility, and material balance constraints.
+
+## Technology Stack
+
+| Technology | Application |
+|---|---|
+| Julia | Numerical computing |
+| JuMP | Mathematical optimization modeling |
+| IBM CPLEX | Mixed-integer optimization |
+| DataFrames.jl | Data preparation and transformation |
+| CSV.jl | Data ingestion and export |
+| Plots.jl | Analytical visualization |
+| Jupyter Notebook | Reproducible computational analysis |
+| Git | Version control |
+
+## Data Sources
+
+- USDA National Agricultural Statistics Service
+- U.S. Census Bureau
+- U.S. Energy Information Administration
+- County-level geographical information
+- Published techno-economic research literature
+
+Literature-based assumptions are distinguished from regional observations. Detailed modeling assumptions and transformations are documented within the computational notebooks.
+
+## Project Roadmap
+
+- [x] Regional data collection and validation
+- [x] Supply and demand estimation
+- [x] Geographical transportation network development
+- [x] Adapted multi-criteria candidate assessment
+- [x] Optimization input preparation
+- [ ] Mathematical model formulation
+- [ ] Baseline MILP optimization
+- [ ] Scenario-based uncertainty analysis
+- [ ] Parameter sensitivity analysis
+- [ ] Centralized versus decentralized network comparison
+- [ ] Final comparative assessment
+
+## Research Reference
+
+Wang et al. (2024). *Regional bioethanol supply chain optimization with the integration of GIS-MCDM method and quantile-based scenario analysis.*
+
+Journal of Environmental Management, Volume 351, 119883.
+
+[https://doi.org/10.1016/j.jenvman.2023.119883](https://doi.org/10.1016/j.jenvman.2023.119883)
+
+## Academic Context
+
+Developed as an academic research project for Optimization in Chemical and Energy System Engineering.
+
+This repository represents an independent regional adaptation and extension of the referenced research methodology. It is intended for academic and analytical purposes.
+
+## Project Status
+
+**Active development.** Computational notebooks, optimization experiments, and documentation are updated incrementally as the project progresses.
