@@ -1,0 +1,8 @@
+year,corn_counties,population_counties,state_population_rows,fuel_rows,complete_13_county_inputs,missing_corn_county_ids,missing_population_county_ids
+2019,6,11,1,1,False,"C04,C05,C06,C07,C08,C09,C10","C10,C13"
+2020,6,11,1,1,False,"C04,C05,C06,C07,C08,C09,C10","C10,C13"
+2021,13,12,1,1,False,,C13
+2022,13,12,1,1,False,,C13
+2023,13,13,1,1,True,,
+2024,6,13,1,1,False,"C04,C05,C06,C07,C08,C09,C10",
+2025,5,1,1,0,False,"C04,C05,C06,C07,C08,C09,C10,C13","C01,C02,C03,C04,C05,C06,C07,C08,C09,C11,C12,C13"

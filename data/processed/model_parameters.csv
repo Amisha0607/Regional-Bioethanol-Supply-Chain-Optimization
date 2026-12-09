@@ -1,0 +1,21 @@
+parameter,value,unit,source
+residue_retention,46.23,percent,Wang et al. supplementary Table S1
+biomass_purchase,50.0,USD/ton,Wang et al. supplementary Table S1
+annual_fixed_operation,100000.0,USD/year,Wang et al. supplementary Table S1
+variable_operation,0.2,USD/L,Wang et al. supplementary Table S1
+biomass_transport,0.2,USD/ton/km,Wang et al. supplementary Table S1
+ethanol_transport,0.057,USD/L/km,Wang et al. supplementary Table S1
+conversion_yield,279.0,L/ton,Wang et al. supplementary Table S1
+maximum_purchasing_radius,50.0,km,Wang et al. supplementary Table S1
+minimum_positive_shipment,1.0,ton,Wang et al. supplementary Table S1
+biomass_collection_GHG,11.9,kg CO2-eq/ton,Wang et al. supplementary Table S1
+biomass_transport_GHG,0.03,kg CO2-eq/ton/km,Wang et al. supplementary Table S1
+ethanol_transport_GHG,6.0e-5,kg CO2-eq/L/km,Wang et al. supplementary Table S1
+refinery_GHG,0.115,kg CO2-eq/L,Wang et al. supplementary Table S1
+gasoline_GHG,2.26,kg CO2/L,Wang et al. supplementary Table S1
+base_year,2023.0,year,Regional data coverage analysis
+ethanol_blending_fraction,0.2,fraction,"Wang et al. (2024), E20 scenario"
+minimum_capacity_utilization,0.6,fraction,"Wang et al. (2024), Equation 6j"
+corn_harvest_index,0.53,fraction,Regional modeling assumption
+corn_grain_moisture,0.155,fraction,Standard corn moisture convention
+earth_radius,6371.0,km,Spherical Earth approximation

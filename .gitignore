@@ -1,0 +1,29 @@
+# macOS system files
+.DS_Store
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Julia temporary files
+*.ji
+*.jl.cov
+*.jl.mem
+LocalPreferences.toml
+
+# IDE settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
+*.zip
+
+# Credentials and licenses
+.env
+.env.*
+*.lic
+*.key
+
+# Reference papers and course materials
+*.pdf
+*.docx

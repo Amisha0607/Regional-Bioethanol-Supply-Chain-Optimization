@@ -1,0 +1,37 @@
+file,county_id,year,status,source
+county_corn_production.csv,C04,2021,unverified legacy extract,Original package; verify in USDA Quick Stats before use
+county_corn_production.csv,C05,2021,unverified legacy extract,Original package; verify in USDA Quick Stats before use
+county_corn_production.csv,C06,2021,unverified legacy extract,Original package; verify in USDA Quick Stats before use
+county_corn_production.csv,C07,2021,unverified legacy extract,Original package; verify in USDA Quick Stats before use
+county_corn_production.csv,C08,2021,unverified legacy extract,Original package; verify in USDA Quick Stats before use
+county_corn_production.csv,C09,2021,unverified legacy extract,Original package; verify in USDA Quick Stats before use
+county_corn_production.csv,C10,2021,unverified legacy extract,Original package; verify in USDA Quick Stats before use
+county_corn_production.csv,C01,2019,retrieved NASS mirror,https://raw.githubusercontent.com/ProductOfAmerica/usda-county-yields/main/data/states/27/counties/013/corn.json
+county_corn_production.csv,C01,2020,retrieved NASS mirror,https://raw.githubusercontent.com/ProductOfAmerica/usda-county-yields/main/data/states/27/counties/013/corn.json
+county_corn_production.csv,C01,2021,corrected 36232000 to 35992000,https://raw.githubusercontent.com/ProductOfAmerica/usda-county-yields/main/data/states/27/counties/013/corn.json
+county_corn_production.csv,C01,2024,retrieved NASS mirror,https://raw.githubusercontent.com/ProductOfAmerica/usda-county-yields/main/data/states/27/counties/013/corn.json
+county_corn_production.csv,C01,2025,retrieved NASS mirror,https://raw.githubusercontent.com/ProductOfAmerica/usda-county-yields/main/data/states/27/counties/013/corn.json
+county_corn_production.csv,C02,2019,retrieved NASS mirror,https://raw.githubusercontent.com/ProductOfAmerica/usda-county-yields/main/data/states/27/counties/015/corn.json
+county_corn_production.csv,C02,2020,retrieved NASS mirror,https://raw.githubusercontent.com/ProductOfAmerica/usda-county-yields/main/data/states/27/counties/015/corn.json
+county_corn_production.csv,C02,2021,corrected 27238000 to 27050000,https://raw.githubusercontent.com/ProductOfAmerica/usda-county-yields/main/data/states/27/counties/015/corn.json
+county_corn_production.csv,C02,2024,retrieved NASS mirror,https://raw.githubusercontent.com/ProductOfAmerica/usda-county-yields/main/data/states/27/counties/015/corn.json
+county_corn_production.csv,C02,2025,retrieved NASS mirror,https://raw.githubusercontent.com/ProductOfAmerica/usda-county-yields/main/data/states/27/counties/015/corn.json
+county_corn_production.csv,C03,2019,retrieved NASS mirror,https://raw.githubusercontent.com/ProductOfAmerica/usda-county-yields/main/data/states/27/counties/047/corn.json
+county_corn_production.csv,C03,2020,retrieved NASS mirror,https://raw.githubusercontent.com/ProductOfAmerica/usda-county-yields/main/data/states/27/counties/047/corn.json
+county_corn_production.csv,C03,2021,corrected 38440000 to 38109000,https://raw.githubusercontent.com/ProductOfAmerica/usda-county-yields/main/data/states/27/counties/047/corn.json
+county_corn_production.csv,C03,2024,retrieved NASS mirror,https://raw.githubusercontent.com/ProductOfAmerica/usda-county-yields/main/data/states/27/counties/047/corn.json
+county_corn_production.csv,C03,2025,retrieved NASS mirror,https://raw.githubusercontent.com/ProductOfAmerica/usda-county-yields/main/data/states/27/counties/047/corn.json
+county_corn_production.csv,C11,2019,retrieved NASS mirror,https://raw.githubusercontent.com/ProductOfAmerica/usda-county-yields/main/data/states/27/counties/033/corn.json
+county_corn_production.csv,C11,2020,retrieved NASS mirror,https://raw.githubusercontent.com/ProductOfAmerica/usda-county-yields/main/data/states/27/counties/033/corn.json
+county_corn_production.csv,C11,2021,corrected 31899000 to 31686000,https://raw.githubusercontent.com/ProductOfAmerica/usda-county-yields/main/data/states/27/counties/033/corn.json
+county_corn_production.csv,C11,2024,retrieved NASS mirror,https://raw.githubusercontent.com/ProductOfAmerica/usda-county-yields/main/data/states/27/counties/033/corn.json
+county_corn_production.csv,C11,2025,retrieved NASS mirror,https://raw.githubusercontent.com/ProductOfAmerica/usda-county-yields/main/data/states/27/counties/033/corn.json
+county_corn_production.csv,C12,2019,retrieved NASS mirror,https://raw.githubusercontent.com/ProductOfAmerica/usda-county-yields/main/data/states/27/counties/063/corn.json
+county_corn_production.csv,C12,2020,retrieved NASS mirror,https://raw.githubusercontent.com/ProductOfAmerica/usda-county-yields/main/data/states/27/counties/063/corn.json
+county_corn_production.csv,C12,2021,corrected 35398000 to 35190000,https://raw.githubusercontent.com/ProductOfAmerica/usda-county-yields/main/data/states/27/counties/063/corn.json
+county_corn_production.csv,C12,2024,retrieved NASS mirror,https://raw.githubusercontent.com/ProductOfAmerica/usda-county-yields/main/data/states/27/counties/063/corn.json
+county_corn_production.csv,C12,2025,retrieved NASS mirror,https://raw.githubusercontent.com/ProductOfAmerica/usda-county-yields/main/data/states/27/counties/063/corn.json
+county_corn_production.csv,C13,2019,retrieved NASS mirror,https://raw.githubusercontent.com/ProductOfAmerica/usda-county-yields/main/data/states/27/counties/127/corn.json
+county_corn_production.csv,C13,2020,retrieved NASS mirror,https://raw.githubusercontent.com/ProductOfAmerica/usda-county-yields/main/data/states/27/counties/127/corn.json
+county_corn_production.csv,C13,2021,corrected 40592000 to 40162000,https://raw.githubusercontent.com/ProductOfAmerica/usda-county-yields/main/data/states/27/counties/127/corn.json
+county_corn_production.csv,C13,2024,retrieved NASS mirror,https://raw.githubusercontent.com/ProductOfAmerica/usda-county-yields/main/data/states/27/counties/127/corn.json
