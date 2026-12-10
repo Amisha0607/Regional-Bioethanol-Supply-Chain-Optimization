@@ -1,0 +1,18 @@
+County polygon and label data — visualization only
+Source: mpl_toolkits.basemap_data/UScounties.shp, .dbf, .shx and .prj,
+from installed basemap-data 2.0.0. The Basemap drawcounties documentation
+attributes the county boundary shapefile to the NOAA Coastal Geospatial
+Data Project (http://coastalgeospatial.noaa.gov/data_gis.html).
+The precise boundary vintage was not available. These are not the verified
+2023 Census cartographic boundaries; the 2023 download was unavailable.
+CRS: NAD83 geographic longitude and latitude (degrees), from source .prj.
+Transformation: retain Minnesota county features intersecting the study
+region plus a small bounding-box buffer; export polygon vertices and a
+representative label point inside each geometry; match 13 study counties
+by name to the existing county IDs. All polygon vertices retained, rounded
+to 7 decimal places. Non-study county IDs left blank. Geometry is only
+for visual presentation; does not replace any model distances or inputs.
+Note: some original bounding boxes differ from the polygon-derived bounds
+(e.g. Brown County). This discrepancy is not corrected by the map update.
+Review it separately before treating the numerical distance model as
+geographically validated.
