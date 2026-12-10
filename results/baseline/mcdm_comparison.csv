@@ -1,0 +1,14 @@
+mcdm_rank,county,suitability_score,selected,installed_capacity_liters
+1,Blue Earth,0.7865679646643994,false,0.0
+2,Waseca,0.7714173715919993,false,0.0
+3,Brown,0.7541296677230355,true,1.0e8
+4,Nicollet,0.705142804987787,false,0.0
+5,Le Sueur,0.70246524391133,false,0.0
+6,Steele,0.6246859505352094,true,1.0e8
+7,Watonwan,0.6185810297245379,false,0.0
+8,Freeborn,0.5249028383466909,false,0.0
+9,Cottonwood,0.5055386517524779,false,0.0
+10,Rice,0.48758743949229844,false,0.0
+11,Olmsted,0.4283777038958384,false,0.0
+12,Jackson,0.338666761777438,false,0.0
+13,Redwood,0.2714859015033414,false,0.0

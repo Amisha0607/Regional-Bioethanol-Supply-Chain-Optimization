@@ -1,0 +1,2 @@
+termination_status,primal_status,objective_MUSD,best_bound_MUSD,gap_pct,elapsed_seconds
+OPTIMAL,FEASIBLE_POINT,530.6530834616835,530.6530834616835,0.0,0.5796385

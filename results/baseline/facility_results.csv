@@ -1,0 +1,14 @@
+county_id,county,selected,capacity_option,installed_capacity_liters,production_liters,inbound_biomass_tons,utilization_pct,suitability_score
+C01,Blue Earth,false,None,0.0,0.0,0.0,0.0,0.7865679646643994
+C02,Brown,true,1,1.0e8,6.302678954947585e7,225902.47150349765,63.02678954947585,0.7541296677230355
+C03,Freeborn,false,None,0.0,0.0,0.0,0.0,0.5249028383466909
+C04,Le Sueur,false,None,0.0,0.0,0.0,0.0,0.70246524391133
+C05,Nicollet,false,None,0.0,0.0,0.0,0.0,0.705142804987787
+C06,Rice,false,None,0.0,0.0,0.0,0.0,0.48758743949229844
+C07,Steele,true,1,1.0e8,9.748198621147583e7,349397.80004113197,97.48198621147583,0.6246859505352094
+C08,Waseca,false,None,0.0,0.0,0.0,0.0,0.7714173715919993
+C09,Watonwan,false,None,0.0,0.0,0.0,0.0,0.6185810297245379
+C10,Olmsted,false,None,0.0,0.0,0.0,0.0,0.4283777038958384
+C11,Cottonwood,false,None,0.0,0.0,0.0,0.0,0.5055386517524779
+C12,Jackson,false,None,0.0,0.0,0.0,0.0,0.338666761777438
+C13,Redwood,false,None,0.0,0.0,0.0,0.0,0.2714859015033414

@@ -1,0 +1,3 @@
+county_id,county,selected,capacity_option,installed_capacity_liters,production_liters,inbound_biomass_tons,utilization_pct,suitability_score
+C02,Brown,true,1,1.0e8,6.302678954947585e7,225902.47150349765,63.02678954947585,0.7541296677230355
+C07,Steele,true,1,1.0e8,9.748198621147583e7,349397.80004113197,97.48198621147583,0.6246859505352094

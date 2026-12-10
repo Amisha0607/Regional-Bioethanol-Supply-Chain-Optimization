@@ -1,0 +1,8 @@
+parameter,value
+base_year,2023
+discount_rate,0.08
+facility_life_years,20
+capital_recovery_factor,0.10185220882315059
+minimum_capacity_utilization,0.6
+maximum_purchasing_radius,50.0
+demand_policy,minimum demand; surplus allowed
