@@ -104,4 +104,8 @@ This repository represents an independent regional adaptation and extension of t
 
 ## Project Status
 
+<<<<<<< Updated upstream
 **Active development.** Computational notebooks, optimization experiments, and documentation are updated incrementally as the project progresses.
+=======
+**Active development.** Computational notebooks, optimization experiments, and documentation are updated incrementally as the project progresses.
+>>>>>>> Stashed changes
