@@ -1,0 +1,3 @@
+model,objective_MUSD,seconds,status
+MILP (saved),530.6530834616835,0.5796385,OPTIMAL
+LP relaxation,397.1268372148923,0.475715209,OPTIMAL

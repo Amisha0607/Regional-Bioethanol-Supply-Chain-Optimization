@@ -1,0 +1,27 @@
+design,county_id,county,installed_capacity_ML
+Baseline,C01,Blue Earth,0.0
+Baseline,C02,Brown,100.0
+Baseline,C03,Freeborn,0.0
+Baseline,C04,Le Sueur,0.0
+Baseline,C05,Nicollet,0.0
+Baseline,C06,Rice,0.0
+Baseline,C07,Steele,100.0
+Baseline,C08,Waseca,0.0
+Baseline,C09,Watonwan,0.0
+Baseline,C10,Olmsted,0.0
+Baseline,C11,Cottonwood,0.0
+Baseline,C12,Jackson,0.0
+Baseline,C13,Redwood,0.0
+High demand,C01,Blue Earth,0.0
+High demand,C02,Brown,100.0
+High demand,C03,Freeborn,0.0
+High demand,C04,Le Sueur,0.0
+High demand,C05,Nicollet,0.0
+High demand,C06,Rice,0.0
+High demand,C07,Steele,150.0
+High demand,C08,Waseca,0.0
+High demand,C09,Watonwan,0.0
+High demand,C10,Olmsted,0.0
+High demand,C11,Cottonwood,0.0
+High demand,C12,Jackson,0.0
+High demand,C13,Redwood,0.0

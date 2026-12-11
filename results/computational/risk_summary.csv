@@ -1,0 +1,3 @@
+design,scenarios,optimal_recourses,reliability,mean_cost_MUSD,Q95_cost_MUSD,Q95_shortage_pct,mean_shortage_risk_pct,passes_95,comparable
+Baseline,30,30,1.0,533.2773137536698,623.06808005891,6.332437352263298e-7,5.115276228521518e-7,true,true
+High demand,30,30,1.0,542.7053707229137,612.4399492113599,6.012153885848193e-7,4.4680651993071285e-7,true,true

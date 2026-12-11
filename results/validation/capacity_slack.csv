@@ -1,0 +1,3 @@
+county,capacity_liters,output_liters,lower_slack_liters,upper_slack_liters,lower_binding,upper_binding
+Brown,1.0e8,6.302678954947585e7,3.0267895494758487e6,3.697321045052415e7,false,false
+Steele,1.0e8,9.748198621147583e7,3.7481986211475834e7,2.5180137885241657e6,false,false

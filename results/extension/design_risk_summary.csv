@@ -1,0 +1,5 @@
+design,scenarios,optimal_recourses,reliability_pct,conditional_mean_cost_MUSD,conditional_Q95_cost_MUSD,passes_95
+Unrestricted,30,30,100.0,533.2773137536699,623.06808005891,true
+Centralized,30,30,100.0,718.7200047285464,821.7782225670098,true
+Decentralized,30,30,100.0,533.2773137536699,623.06808005891,true
+Small-scale decentralized,30,30,100.0,533.2773137536699,623.06808005891,true

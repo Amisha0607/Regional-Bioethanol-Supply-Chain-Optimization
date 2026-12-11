@@ -1,0 +1,21 @@
+constraint,reference,unit,max_violation,tolerance,passed
+Facility binary values,Domain,binary,0.0,1.0e-6,true
+Shipment binary values,Domain,binary,0.0,1.0e-6,true
+Biomass non-negativity,6p,tons,0.0,0.01,true
+Distribution non-negativity,6q,L,0.0,10.0,true
+Output non-negativity,6r,L,0.0,10.0,true
+Available biomass,6g,tons,0.0,0.01,true
+Minimum shipment,6h,tons,0.0,0.01,true
+Maximum shipment,6h,tons,0.0,0.01,true
+Output balance,6i,L,1.4901161193847656e-8,10.0,true
+Minimum capacity,6j,L,0.0,10.0,true
+Maximum capacity,6j,L,0.0,10.0,true
+One capacity option,6k,binary,0.0,1.0e-6,true
+Saved installed capacity,Reporting,L,0.0,10.0,true
+Distribution balance,6l,L,1.4901161193847656e-8,10.0,true
+Demand satisfaction,6m,L,0.0,10.0,true
+Facility linkage,6n,binary,0.0,1.0e-6,true
+Purchasing eligibility,6o,binary,0.0,1.0e-6,true
+Radius matrix consistency,6o,binary,0.0,0.0,true
+Purchasing radius (physical),6o,km,0.0,1.0e-5,true
+Capital recovery factor,6b,fraction,0.0,1.0e-10,true

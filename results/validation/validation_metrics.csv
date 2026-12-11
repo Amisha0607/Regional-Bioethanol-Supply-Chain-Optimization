@@ -1,0 +1,11 @@
+metric,value
+MILP_MUSD,530.6530834616835
+LP_MUSD,397.1268372148923
+integrality_gap_pct,25.162625151585058
+solver_best_bound_MUSD,530.6530834616835
+solver_gap_pct,0.0
+benchmark_MUSD,827.56768729342
+benchmark_savings_pct,35.877984168618624
+objective_difference_USD,1.1368683772161603e-7
+geography_flagged_counties,1.0
+geography_changed_directed_routes,8.0

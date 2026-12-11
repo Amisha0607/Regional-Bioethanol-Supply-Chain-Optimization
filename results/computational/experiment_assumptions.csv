@@ -1,0 +1,10 @@
+parameter,value
+seed,5801.0
+synthetic_scenarios,30.0
+supply_std,0.15
+demand_std,0.1
+factor_lower,0.5
+factor_upper,1.5
+service_target,0.9
+reliability_target,0.95
+baseline_cost_MUSD,530.6530834616835

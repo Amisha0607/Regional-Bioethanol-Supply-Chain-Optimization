@@ -1,0 +1,10 @@
+check,result
+All mathematical constraints and variable checks,PASS
+All objective components,PASS
+Recalculated total objective,PASS
+Saved solver optimal status,PASS
+LP lower bound relationship,PASS
+Solver best bound relationship,PASS
+Benchmark cost relationship,PASS
+Geographical midpoint review (>5 km),REVIEW
+Geographical route eligibility review,REVIEW
