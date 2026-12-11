@@ -504,21 +504,21 @@ Introducing additional restrictions reduces or preserves the original feasible s
 For feasible restricted models, adding constraints cannot decrease the optimal value of a minimization problem.
 
 $$
-F^*_{\mathrm{unrestricted}}
+F^{\ast}_{\mathrm{unrestricted}}
 \leq
-F^*_{\mathrm{centralized}}
+F^{\ast}_{\mathrm{centralized}}
 $$
 
 $$
-F^*_{\mathrm{unrestricted}}
+F^{\ast}_{\mathrm{unrestricted}}
 \leq
-F^*_{\mathrm{decentralized}}
+F^{\ast}_{\mathrm{decentralized}}
 $$
 
 $$
-F^*_{\mathrm{decentralized}}
+F^{\ast}_{\mathrm{decentralized}}
 \leq
-F^*_{\mathrm{small-scale}}
+F^{\ast}_{\mathrm{small-scale}}
 $$
 
 These mathematical relationships provide additional consistency checks for the optimization results.
